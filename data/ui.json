@@ -1,0 +1,590 @@
+{
+ "title": {
+  "ar": "ضوابط الأمن السيبراني الأساسية في البحرين",
+  "en": "Bahrain Baseline Cybersecurity Controls"
+ },
+ "edition": {
+  "ar": "وثيقة المركز الوطني للأمن السيبراني، 2022",
+  "en": "National Cyber Security Center document, 2022"
+ },
+ "ask_h": {
+  "ar": "ما الحد الأدنى الذي يلزمك؟",
+  "en": "What is the least you must have in place?"
+ },
+ "lead": {
+  "ar": "قيم جهتك بضوابط المركز الوطني للأمن السيبراني في البحرين ضابطا ضابطا، واعرف موعد كل عمل يتكرر، واكتب تقرير الحادث كما تطلبه الوثيقة.",
+  "en": "Assess your entity against the controls of Bahrain’s National Cyber Security Center one by one, see when each repeated task is due, and write the incident report the document asks for."
+ },
+ "cases": {
+  "ar": "ما الموجود لديكم؟",
+  "en": "Which of these do you have?"
+ },
+ "q_cloud": {
+  "ar": "خدمات سحابية",
+  "en": "Cloud services"
+ },
+ "q_ot": {
+  "ar": "تقنيات تشغيلية أو إنترنت الأشياء",
+  "en": "OT or IoT"
+ },
+ "q_social": {
+  "ar": "حسابات تواصل اجتماعي",
+  "en": "Social media accounts"
+ },
+ "q_dev": {
+  "ar": "تطوير برامج",
+  "en": "Software development"
+ },
+ "count_l": {
+  "ar": "ضابطا للتقييم",
+  "en": "controls to assess"
+ },
+ "fits": {
+  "ar": "على من تسري الوثيقة؟",
+  "en": "Who does the document bind?"
+ },
+ "fits_1": {
+  "ar": "تلزم الجهات العامة والخاصة في القطاعات الحيوية ضمن البنية التحتية الوطنية الحيوية في مملكة البحرين، وتشجع بقية الجهات على اتباعها.",
+  "en": "It is mandatory for public and private entities in the critical sectors of Bahrain’s critical national infrastructure. Other entities are encouraged to follow it."
+ },
+ "fits_2": {
+  "ar": "لا تذكر الوثيقة استثناءات، وإخراج ما ليس لديكم من التقييم قراءة منا لأن ضوابطه لا تجد ما تطبق عليه.",
+  "en": "The document lists no exemptions. Leaving out what you do not have is our reading, because those controls would have nothing to apply to."
+ },
+ "sieve_l": {
+  "ar": "كل ثقب ضابط، تستقر فيه لؤلؤة حين تطبقه، كما كان تجار اللؤلؤ في الخليج العربي يفرزونه بالغربال.",
+  "en": "Each hole is a control and holds a pearl once you meet it. Pearl merchants of the Arabian Gulf graded pearls with sieves like this."
+ },
+ "domain": {
+  "ar": "المجال {n}",
+  "en": "Domain {n}"
+ },
+ "left": {
+  "ar": "بقي {n} من {m}",
+  "en": "{n} of {m} left"
+ },
+ "all_done": {
+  "ar": "اكتمل",
+  "en": "Complete"
+ },
+ "none_here": {
+  "ar": "ليس لديكم",
+  "en": "Not in use"
+ },
+ "t_list": {
+  "ar": "التقييم",
+  "en": "Assessment"
+ },
+ "t_calendar": {
+  "ar": "المواعيد",
+  "en": "Due dates"
+ },
+ "t_incident": {
+  "ar": "تقرير الحادث",
+  "en": "Incident report"
+ },
+ "t_forms": {
+  "ar": "النماذج",
+  "en": "Forms"
+ },
+ "t_report": {
+  "ar": "التقرير",
+  "en": "Report"
+ },
+ "t_sources": {
+  "ar": "المصدر",
+  "en": "Source"
+ },
+ "tabs": {
+  "ar": "أقسام الأداة",
+  "en": "Sections of the tool"
+ },
+ "theme": {
+  "ar": "الوضع الفاتح أو الداكن",
+  "en": "Light or dark"
+ },
+ "skip": {
+  "ar": "انتقل إلى الضوابط",
+  "en": "Skip to the controls"
+ },
+ "search": {
+  "ar": "ابحث في الضوابط",
+  "en": "Search the controls"
+ },
+ "filter": {
+  "ar": "ما يعرض",
+  "en": "What to show"
+ },
+ "f_must": {
+  "ar": "ما لديكم",
+  "en": "In scope"
+ },
+ "f_open": {
+  "ar": "ما بقي",
+  "en": "Still open"
+ },
+ "f_all": {
+  "ar": "كل الضوابط",
+  "en": "All"
+ },
+ "nothing": {
+  "ar": "لا يوجد ضابط بهذا الوصف، فجرب كلمة أخرى أو اعرض كل الضوابط.",
+  "en": "No control matches. Try another word or show all controls."
+ },
+ "must": {
+  "ar": "ضمن التقييم",
+  "en": "In scope"
+ },
+ "not": {
+  "ar": "خارج التقييم",
+  "en": "Out of scope"
+ },
+ "page": {
+  "ar": "صفحة {n}",
+  "en": "Page {n}"
+ },
+ "should": {
+  "ar": "عنوانه في الوثيقة بصيغة should لا must",
+  "en": "Its heading says should, not must"
+ },
+ "e_0": {
+  "ar": "يتكرر دوريا دون مدة محددة",
+  "en": "Repeats, with no interval set"
+ },
+ "e_3": {
+  "ar": "كل 3 أشهر على الأقل",
+  "en": "At least every 3 months"
+ },
+ "e_12": {
+  "ar": "مرة كل سنة",
+  "en": "Every year"
+ },
+ "st_done": {
+  "ar": "مطبق",
+  "en": "Met"
+ },
+ "st_partial": {
+  "ar": "جزئيا",
+  "en": "Partly"
+ },
+ "st_missing": {
+  "ar": "غير مطبق",
+  "en": "Not met"
+ },
+ "st_na": {
+  "ar": "لا ينطبق",
+  "en": "Not applicable"
+ },
+ "st_open": {
+  "ar": "لم يقيم",
+  "en": "Not assessed"
+ },
+ "more": {
+  "ar": "المسؤول والدليل",
+  "en": "Owner and evidence"
+ },
+ "proof": {
+  "ar": "دليل مقترح منا: {x}",
+  "en": "Evidence we suggest: {x}"
+ },
+ "owner": {
+  "ar": "المسؤول",
+  "en": "Owner"
+ },
+ "ev_field": {
+  "ar": "مكان الدليل",
+  "en": "Where the evidence is"
+ },
+ "met": {
+  "ar": "من الضوابط مطبق",
+  "en": "of the controls met"
+ },
+ "counted": {
+  "ar": "ما لم تقيمه يحسب غير مطبق، والمطبق جزئيا يحسب نصفا.",
+  "en": "What you have not assessed counts as not met. Partly met counts as half."
+ },
+ "cal_t": {
+  "ar": "ما يتكرر ومتى يحين",
+  "en": "What repeats, and when it is due"
+ },
+ "cal_p": {
+  "ar": "اكتب متى نفذت كل عمل آخر مرة فتعرف موعده القادم، ثم أضف المواعيد إلى تقويمك.",
+  "en": "Enter when each task was last done to see its next date, then add the dates to your calendar."
+ },
+ "cal_fixed": {
+  "ar": "مدته محددة في الوثيقة",
+  "en": "Interval set by the document"
+ },
+ "cal_free": {
+  "ar": "دوري والمدة لك",
+  "en": "Periodic, and the interval is yours"
+ },
+ "cal_free_p": {
+  "ar": "تطلب الوثيقة هذه المراجعات دوريا أو بانتظام ولا تحدد المدة، واقترحنا سنة حتى تختار غيرها.",
+  "en": "The document asks for these periodically or regularly and sets no interval. We suggest a year until you choose another."
+ },
+ "last": {
+  "ar": "آخر مرة",
+  "en": "Last done"
+ },
+ "every": {
+  "ar": "المدة",
+  "en": "Interval"
+ },
+ "due": {
+  "ar": "الموعد القادم",
+  "en": "Next due"
+ },
+ "m_1": {
+  "ar": "كل شهر",
+  "en": "Every month"
+ },
+ "m_3": {
+  "ar": "كل 3 أشهر",
+  "en": "Every 3 months"
+ },
+ "m_6": {
+  "ar": "كل 6 أشهر",
+  "en": "Every 6 months"
+ },
+ "m_12": {
+  "ar": "كل سنة",
+  "en": "Every year"
+ },
+ "due_none": {
+  "ar": "اكتب آخر مرة",
+  "en": "Enter the last date"
+ },
+ "due_late": {
+  "ar": "متأخر {n} يوما",
+  "en": "{n} days late"
+ },
+ "due_in": {
+  "ar": "بعد {n} يوما",
+  "en": "In {n} days"
+ },
+ "due_now": {
+  "ar": "اليوم",
+  "en": "Today"
+ },
+ "ics": {
+  "ar": "أضف المواعيد إلى تقويمك",
+  "en": "Add the dates to your calendar"
+ },
+ "inc_t": {
+  "ar": "تقرير الحادث",
+  "en": "Incident report"
+ },
+ "inc_p": {
+  "ar": "هذه هي العناصر التي يطلبها الضابط 4.2.8 في التقرير المقدم إلى الإدارة، وما تتركه فارغا يبقى خانة تملأ في الملف.",
+  "en": "Control 4.2.8 asks for these items in the report to management. What you leave empty stays as a blank in the file."
+ },
+ "i_level": {
+  "ar": "تصنيف الحادث",
+  "en": "Classification"
+ },
+ "l_low": {
+  "ar": "منخفض",
+  "en": "Low"
+ },
+ "l_medium": {
+  "ar": "متوسط",
+  "en": "Medium"
+ },
+ "l_high": {
+  "ar": "عال",
+  "en": "High"
+ },
+ "tell_yes": {
+  "ar": "يطلب الضابط 4.2.5 إبلاغ المركز الوطني للأمن السيبراني ومنظم قطاعك بهذا الحادث، ولا تحدد الوثيقة عدد ساعات، فأبلغ فورا وراجع مهلة منظم قطاعك.",
+  "en": "Control 4.2.5 asks you to inform the National Cyber Security Center and your sector regulator of this incident. The document sets no number of hours, so tell them at once and check your regulator’s deadline."
+ },
+ "tell_no": {
+  "ar": "لا يلزم الضابط 4.2.5 بالإبلاغ عن الحادث المنخفض، لكن التقرير يقدم إلى الإدارة.",
+  "en": "Control 4.2.5 does not call for a notice of a low incident. The report still goes to management."
+ },
+ "tell_none": {
+  "ar": "اختر التصنيف لتعرف من تبلغ.",
+  "en": "Choose a classification to see whom to inform."
+ },
+ "told_ncsc": {
+  "ar": "أبلغنا المركز الوطني للأمن السيبراني",
+  "en": "National Cyber Security Center informed"
+ },
+ "told_sector": {
+  "ar": "أبلغنا منظم القطاع",
+  "en": "Sector regulator informed"
+ },
+ "i_title": {
+  "ar": "عنوان الحادث",
+  "en": "Title of the incident"
+ },
+ "i_occurred": {
+  "ar": "وقت وقوعه",
+  "en": "When it occurred"
+ },
+ "i_detected": {
+  "ar": "وقت اكتشافه",
+  "en": "When it was detected"
+ },
+ "i_duration": {
+  "ar": "مدة الهجوم",
+  "en": "How long the attack lasted"
+ },
+ "i_resources": {
+  "ar": "الأنظمة والموارد المتأثرة",
+  "en": "Systems and resources involved"
+ },
+ "i_technical": {
+  "ar": "التفاصيل التقنية",
+  "en": "Technical details"
+ },
+ "i_cause": {
+  "ar": "السبب الجذري",
+  "en": "Root cause"
+ },
+ "i_iocs": {
+  "ar": "مؤشرات الاختراق",
+  "en": "Indicators of compromise"
+ },
+ "i_actions": {
+  "ar": "الإجراءات التصحيحية المنفذة والمخطط لها",
+  "en": "Corrective activities, done and planned"
+ },
+ "i_impact": {
+  "ar": "وصف الأثر وعدد العملاء المتأثرين",
+  "en": "Impact, and customers affected"
+ },
+ "i_cost": {
+  "ar": "الكلفة التقديرية للحادث",
+  "en": "Estimated cost of the incident"
+ },
+ "i_fix": {
+  "ar": "كلفة الإجراءات التصحيحية",
+  "en": "Estimated cost of corrective actions"
+ },
+ "entity": {
+  "ar": "اسم الجهة",
+  "en": "Name of the entity"
+ },
+ "inc_b": {
+  "ar": "نزل التقرير بصيغة Word",
+  "en": "Download the report as a Word file"
+ },
+ "fresh": {
+  "ar": "ابدأ حادثا جديدا",
+  "en": "Start a new incident"
+ },
+ "forms_t": {
+  "ar": "نماذج تحتاجها الضوابط",
+  "en": "Forms the controls call for"
+ },
+ "forms_p": {
+  "ar": "ملفات Word جاهزة للتعبئة بالعربية والإنجليزية، صغناها من نص الضوابط وليست نماذج صادرة عن المركز.",
+  "en": "Word files ready to fill in, in Arabic and English. We wrote them from the controls. They are not forms of the Center."
+ },
+ "fm_assets": {
+  "ar": "سجل الأصول",
+  "en": "Asset inventory"
+ },
+ "fm_assets_p": {
+  "ar": "فيه الحقول التي يذكرها الضابط 3.1.1، من رقم الأصل إلى ترخيصه.",
+  "en": "Has the fields control 3.1.1 names, from the asset ID to its licence."
+ },
+ "fm_risks": {
+  "ar": "سجل المخاطر",
+  "en": "Risk register"
+ },
+ "fm_risks_p": {
+  "ar": "تقييم كل خطر وطريقة معالجته ومراجعته، بحسب الضوابط 1.3.2 و1.3.3 و1.3.4.",
+  "en": "The assessment, treatment and review of each risk, under controls 1.3.2, 1.3.3 and 1.3.4."
+ },
+ "fm_supplier": {
+  "ar": "ملحق أمن للعقود",
+  "en": "Security annex for contracts"
+ },
+ "fm_supplier_p": {
+  "ar": "ما يشترطه الضابط 5.1.1 على الطرف الخارجي، وراجعه مع إدارتك القانونية قبل استخدامه.",
+  "en": "What control 5.1.1 asks of a third party. Have your legal department review it before use."
+ },
+ "fm_pentest": {
+  "ar": "اعتماد نطاق اختبار الاختراق",
+  "en": "Penetration test scope approval"
+ },
+ "fm_pentest_p": {
+  "ar": "الأنظمة والمواقع والأساليب والأدوات لتعتمدها الإدارة العليا، بحسب الضابط 3.3.4.",
+  "en": "Systems, locations, techniques and tools for senior management to approve, under control 3.3.4."
+ },
+ "fm_incident": {
+  "ar": "تقرير الحادث",
+  "en": "Incident report"
+ },
+ "fm_incident_p": {
+  "ar": "يعبأ من قسم «تقرير الحادث» بالعناصر التي يطلبها الضابط 4.2.8.",
+  "en": "Filled in from the Incident report section with the items control 4.2.8 asks for."
+ },
+ "print": {
+  "ar": "اطبع التقرير",
+  "en": "Print the report"
+ },
+ "save": {
+  "ar": "احفظ التقييم",
+  "en": "Save the assessment"
+ },
+ "open": {
+  "ar": "افتح تقييما محفوظا",
+  "en": "Open a saved one"
+ },
+ "csv": {
+  "ar": "سجل Excel",
+  "en": "Excel register"
+ },
+ "clear": {
+  "ar": "امسح كل شيء",
+  "en": "Clear everything"
+ },
+ "sure": {
+  "ar": "سيمسح التقييم والمواعيد وتقرير الحادث من هذا المتصفح، فهل تريد المتابعة؟",
+  "en": "This clears the assessment, the dates and the incident report from this browser. Continue?"
+ },
+ "sure_b": {
+  "ar": "ستمسح تفاصيل هذا الحادث، فهل تريد المتابعة؟",
+  "en": "This clears the details of this incident. Continue?"
+ },
+ "rep_t": {
+  "ar": "تقرير تطبيق ضوابط الأمن السيبراني الأساسية",
+  "en": "Baseline Cybersecurity Controls assessment"
+ },
+ "rep_for": {
+  "ar": "الجهة",
+  "en": "Entity"
+ },
+ "rep_n": {
+  "ar": "الضوابط المقيمة",
+  "en": "Controls in scope"
+ },
+ "rep_date": {
+  "ar": "التاريخ",
+  "en": "Date"
+ },
+ "rep_unset": {
+  "ar": "لم يحدد",
+  "en": "Not set"
+ },
+ "c_control": {
+  "ar": "الضابط",
+  "en": "Control"
+ },
+ "c_domain": {
+  "ar": "المجال",
+  "en": "Domain"
+ },
+ "c_sub": {
+  "ar": "المجال الفرعي",
+  "en": "Subdomain"
+ },
+ "c_text": {
+  "ar": "المتطلب",
+  "en": "Requirement"
+ },
+ "c_page": {
+  "ar": "الصفحة",
+  "en": "Page"
+ },
+ "c_must": {
+  "ar": "ضمن التقييم؟",
+  "en": "In scope?"
+ },
+ "c_status": {
+  "ar": "الحالة",
+  "en": "Result"
+ },
+ "c_owner": {
+  "ar": "المسؤول",
+  "en": "Owner"
+ },
+ "c_evidence": {
+  "ar": "الدليل",
+  "en": "Evidence"
+ },
+ "c_last": {
+  "ar": "آخر مرة",
+  "en": "Last done"
+ },
+ "c_due": {
+  "ar": "الموعد القادم",
+  "en": "Next due"
+ },
+ "c_score": {
+  "ar": "مطبق",
+  "en": "Met"
+ },
+ "saved": {
+  "ar": "نزل الملف",
+  "en": "File downloaded"
+ },
+ "opened": {
+  "ar": "فتح التقييم",
+  "en": "Assessment opened"
+ },
+ "cleared": {
+  "ar": "مسح كل شيء",
+  "en": "Everything is cleared"
+ },
+ "badfile": {
+  "ar": "هذا الملف ليس من هذه الأداة",
+  "en": "This file is not from this tool"
+ },
+ "src_t": {
+  "ar": "النص الرسمي",
+  "en": "The official text"
+ },
+ "src_p": {
+  "ar": "أصدر المركز الوطني للأمن السيبراني في مملكة البحرين الوثيقة NCSC-CP-D22-0001 عام 2022 بالإنجليزية، والأرقام والصفحات هنا منها، أما الصياغة المختصرة والعربية والأدلة المقترحة والنماذج فمن عملنا.",
+  "en": "The National Cyber Security Center of the Kingdom of Bahrain published document NCSC-CP-D22-0001 in 2022, in English. The numbers and pages here are from it. The short wording, the Arabic, the suggested evidence and the forms are our own work."
+ },
+ "src_doc": {
+  "ar": "الوثيقة، ملف PDF بالإنجليزية",
+  "en": "The document, PDF in English"
+ },
+ "src_site": {
+  "ar": "موقع المركز الوطني للأمن السيبراني",
+  "en": "The Center’s website"
+ },
+ "unit_t": {
+  "ar": "كيف عددنا الضوابط",
+  "en": "How the controls are counted"
+ },
+ "unit_p": {
+  "ar": "كل ضابط مرقم في الوثيقة ضابط واحد هنا، فالمجموع 81 ضابطا في 7 مجالات، منها 5 مجالات فيها 17 مجالا فرعيا، أما المجالان 6 و7 فضوابطهما مباشرة.",
+  "en": "Each numbered control of the document is one control here, 81 in 7 domains. 5 of the domains hold 17 subdomains, and domains 6 and 7 list their controls directly."
+ },
+ "fine_t": {
+  "ar": "المواعيد والمخالفة",
+  "en": "Deadlines and violations"
+ },
+ "fine_p": {
+  "ar": "لا تذكر الوثيقة موعدا نهائيا للتطبيق ولا غرامة، ويقول الضابط 7.4 إن عدم الالتزام الذي يكشفه المدقق يعالج بحسب قانون الأمن السيبراني ولوائح القطاع أو لوائح الجهة، فارجع إلى المركز ومنظم قطاعك.",
+  "en": "The document gives no final date for compliance and no fine. Control 7.4 says that non-compliance found by an auditor is dealt with under cybersecurity law, sector regulations or the entity’s own rules, so check with the Center and your regulator."
+ },
+ "note_t": {
+  "ar": "ملاحظة على الإحالات",
+  "en": "A note on references"
+ },
+ "note_p": {
+  "ar": "يحيل الضابط 5.2.3 إلى المجال الفرعي 3.5 بوصفه التشفير، والتشفير في الوثيقة نفسها هو 3.4.",
+  "en": "Control 5.2.3 refers to subdomain 3.5 for encryption. In the document itself encryption is 3.4."
+ },
+ "indep": {
+  "ar": "أداة مستقلة لا صلة لها بالمركز الوطني للأمن السيبراني، والنص المعتمد هو وثيقة المركز.",
+  "en": "An independent tool with no link to the National Cyber Security Center. The text that counts is the Center’s document."
+ },
+ "private": {
+  "ar": "يبقى ما تكتبه في متصفحك ولا يرسل إلى أي مكان.",
+  "en": "What you enter stays in your browser and is sent nowhere."
+ },
+ "code": {
+  "ar": "الكود على GitHub",
+  "en": "Code on GitHub"
+ }
+}

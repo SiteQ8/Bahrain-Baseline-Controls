@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>ضوابط الأمن السيبراني الأساسية في البحرين</title>
+<meta name="description" content="قيم جهتك بضوابط الأمن السيبراني الأساسية في البحرين، واعرف مواعيد ما يتكرر منها، واكتب تقرير الحادث. Assess your entity against Bahrain’s Baseline Cybersecurity Controls, see what is due and when, and write the incident report.">
+<meta name="author" content="Ali AlEnezi">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ضوابط الأمن السيبراني الأساسية في البحرين">
+<meta property="og:description" content="Bahrain Baseline Cybersecurity Controls, NCSC-CP-D22-0001, in Arabic and English">
+<meta property="og:url" content="https://siteq8.github.io/Bahrain-Baseline-Controls/">
+<meta property="og:image" content="https://siteq8.github.io/Bahrain-Baseline-Controls/media/share-ar.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://siteq8.github.io/Bahrain-Baseline-Controls/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/tajawal-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+<link rel="stylesheet" href="assets/guide.css">
+<script type="module" src="assets/app.js"></script>
+</head>
+<body>
+<a class="skip" id="skip" href="#main">انتقل إلى الضوابط</a>
+<header class="top">
+  <div class="brand"><svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="var(--brass)"/><g fill="var(--hole)"><circle cx="16" cy="6.6" r="3.1"/><circle cx="24.1" cy="11.3" r="3.1"/><circle cx="24.1" cy="20.7" r="3.1"/><circle cx="16" cy="25.4" r="3.1"/><circle cx="7.9" cy="20.7" r="3.1"/><circle cx="7.9" cy="11.3" r="3.1"/></g><circle cx="16" cy="16" r="4.1" fill="var(--pearl)"/></svg><p><b id="t-title"></b><span id="t-edition"></span></p></div>
+  <nav class="tools">
+    <a class="sq-l" href="about/"><span data-l="ar" lang="ar">شرح الأداة</span><span data-l="en" lang="en">About</span></a>
+    <button type="button" class="sq-l alarm" data-tab="incident"><span data-l="ar" lang="ar">وقع حادث</span><span data-l="en" lang="en">We had an incident</span></button>
+    <button type="button" class="sq-l" data-tour><span data-l="ar" lang="ar">جولة</span><span data-l="en" lang="en">Tour</span></button>
+    <button type="button" id="theme"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
+    <button type="button" id="lang"></button>
+  </nav>
+</header>
+<section class="open">
+  <div class="map" id="map"><svg class="sieve" id="sieve" aria-hidden="true"></svg></div>
+  <div class="start">
+    <h1 id="ask"></h1>
+    <p id="lead"></p>
+    <fieldset id="who"><legend id="l-cases"></legend><div id="cases"></div></fieldset>
+    <div class="answer" id="answer" aria-live="polite"></div>
+    <p id="hint"></p>
+  </div>
+</section>
+<ul class="zones" id="zones"></ul>
+<div class="tabs" id="tabs" role="tablist"></div>
+<main id="main" tabindex="-1"></main>
+<footer class="foot"><p id="f-1"></p><p id="f-2"></p><p><a id="f-code" href="https://github.com/SiteQ8/Bahrain-Baseline-Controls"></a><a href="https://github.3li.info/">github.3li.info</a></p></footer>
+<div id="flash" role="status"></div>
+<noscript><p class="nojs">تحتاج الأداة إلى JavaScript. The tool needs JavaScript.</p></noscript>
+<dialog class="sq sq-notice" id="sq-notice" aria-labelledby="nt">
+  <div class="sq-in">
+    <h2 id="nt"><span data-l="ar" lang="ar">أداة مستقلة تساعدك على الاستعداد</span><span data-l="en" lang="en">An independent tool to help you prepare</span></h2>
+    <p><span data-l="ar" lang="ar">نص الضوابط هنا صياغة مختصرة منا، والنص المعتمد هو وثيقة المركز الوطني للأمن السيبراني في البحرين بالإنجليزية، ولا تعد نتيجتك شهادة التزام ولا النماذج استشارة قانونية.</span><span data-l="en" lang="en">The wording of the controls here is our own summary. The text that counts is the document of Bahrain’s National Cyber Security Center. Your result is not a certificate of compliance, and the forms are not legal advice.</span></p>
+    <p><span data-l="ar" lang="ar">يبقى ما تكتبه في متصفحك ولا يرسل إلى أي مكان.</span><span data-l="en" lang="en">What you enter stays in your browser and is sent nowhere.</span></p>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-enter><span data-l="ar" lang="ar">ابدأ</span><span data-l="en" lang="en">Start</span></button>
+      <button type="button" class="sq-text" data-tour><span data-l="ar" lang="ar">خذني في جولة</span><span data-l="en" lang="en">Show me around</span></button>
+      <button type="button" class="sq-text" data-sq-lang><span data-l="ar" lang="en">English</span><span data-l="en" lang="ar">العربية</span></button>
+    </div>
+  </div>
+</dialog>
+<dialog class="sq sq-tour" id="sq-tour" aria-label="جولة | Tour">
+  <div class="sq-ring" aria-hidden="true"></div>
+  <div class="sq-card">
+    <p class="sq-n"></p>
+    <div aria-live="polite">
+      <div class="sq-step" data-at="#who" hidden><h2><span data-l="ar" lang="ar">ما لديكم</span><span data-l="en" lang="en">What you have</span></h2><p><span data-l="ar" lang="ar">أزل ما ليس لديكم فتخرج ضوابطه من التقييم.</span><span data-l="en" lang="en">Clear what you do not have, and its controls leave the assessment.</span></p></div>
+      <div class="sq-step" data-at="#map" hidden><h2><span data-l="ar" lang="ar">الغربال</span><span data-l="en" lang="en">The sieve</span></h2><p><span data-l="ar" lang="ar">كل ثقب ضابط، يمتلئ بلؤلؤة حين تطبقه، واضغط عليه لتصل إليه.</span><span data-l="en" lang="en">Each hole is a control and holds a pearl once you meet it. Press one to go to it.</span></p></div>
+      <div class="sq-step" data-at="#zones" hidden><h2><span data-l="ar" lang="ar">المجالات السبعة</span><span data-l="en" lang="en">The seven domains</span></h2><p><span data-l="ar" lang="ar">يظهر تحت كل مجال ما بقي منه، واضغط عليه لتبدأ به.</span><span data-l="en" lang="en">Each domain shows what is left in it. Press one to start there.</span></p></div>
+      <div class="sq-step" data-at="#rows" hidden><h2><span data-l="ar" lang="ar">التقييم</span><span data-l="en" lang="en">The assessment</span></h2><p><span data-l="ar" lang="ar">حدد حالة كل ضابط، واكتب المسؤول ومكان الدليل إن أردت.</span><span data-l="en" lang="en">Set the result of each control. You can note who owns it and where the evidence is.</span></p></div>
+      <div class="sq-step" data-at="#tab-calendar" hidden><h2><span data-l="ar" lang="ar">المواعيد</span><span data-l="en" lang="en">Due dates</span></h2><p><span data-l="ar" lang="ar">ما يتكرر من الضوابط ومتى يحين موعده القادم.</span><span data-l="en" lang="en">The controls that repeat, and when each is next due.</span></p></div>
+      <div class="sq-step" data-at="#tab-incident" hidden><h2><span data-l="ar" lang="ar">تقرير الحادث</span><span data-l="en" lang="en">The incident report</span></h2><p><span data-l="ar" lang="ar">اكتب تفاصيل الحادث واعرف من تبلغ، ثم نزل التقرير معبأ.</span><span data-l="en" lang="en">Enter the details, see whom to inform, and download the report filled in.</span></p></div>
+    </div>
+    <div class="sq-go">
+      <button type="button" class="sq-btn" data-next><span class="more"><span data-l="ar" lang="ar">التالي</span><span data-l="en" lang="en">Next</span></span><span class="last"><span data-l="ar" lang="ar">إنهاء</span><span data-l="en" lang="en">Done</span></span></button>
+      <button type="button" class="sq-text" data-back><span data-l="ar" lang="ar">السابق</span><span data-l="en" lang="en">Back</span></button>
+      <button type="button" class="sq-text" data-end><span data-l="ar" lang="ar">إنهاء الجولة</span><span data-l="en" lang="en">End the tour</span></button>
+    </div>
+  </div>
+</dialog>
+<script src="assets/guide.js" data-key="bhb-notice" defer></script>
+</body>
+</html>

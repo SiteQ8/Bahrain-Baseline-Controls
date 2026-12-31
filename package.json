@@ -1,0 +1,33 @@
+{
+  "name": "bahrain-baseline-controls",
+  "version": "1.0.0",
+  "description": "Readiness toolkit for the Baseline Cybersecurity Controls of Bahrain, NCSC-CP-D22-0001, in Arabic and English",
+  "type": "module",
+  "bin": {
+    "bahrain-baseline-controls": "bin/cli.mjs"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "test": "node --test test/*.test.mjs",
+    "check": "node scripts/build.mjs --check && node --test test/*.test.mjs",
+    "start": "node bin/cli.mjs serve"
+  },
+  "files": [
+    "bin",
+    "src",
+    "data",
+    "docs",
+    "LICENSE",
+    "NOTICE.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "author": "Ali AlEnezi (https://3li.info)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SiteQ8/Bahrain-Baseline-Controls.git"
+  },
+  "homepage": "https://siteq8.github.io/Bahrain-Baseline-Controls/"
+}
