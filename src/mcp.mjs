@@ -4,7 +4,7 @@ import { readFileSync } from 'node:fs';
 import * as core from './core.js';
 
 const { version } = JSON.parse(readFileSync(new URL('../package.json', import.meta.url), 'utf8'));
-const NOTE = 'Independent summary of the Baseline Cybersecurity Controls of Bahrain, document NCSC-CP-D22-0001 (2022) of the National Cyber Security Center. The document of the Center is the one that counts. The evidence is a suggestion of this toolkit.';
+const NOTE = 'Independent summary of the Baseline Cybersecurity Controls of Bahrain, document NCSC-CP-D22-0001 (2022) of the National Cyber Security Center. The document of the Center is the one that counts. The evidence is a suggestion of this toolkit. Decision No. 36 of 2026 of the Center, in force since 19 August 2026, adopts separate standards for critical sectors that are sent only to the entities they bind and are not covered here.';
 const str = (description) => ({ type: 'string', description });
 const bool = (description) => ({ type: 'boolean', description });
 const CASES = { cloud: bool('It uses cloud services. Left out means yes'), ot: bool('It has operational technology or IoT. Left out means yes'), social: bool('It has social media accounts. Left out means yes'), dev: bool('It develops software. Left out means yes') };

@@ -95,6 +95,10 @@ Read-only, and it answers from the bundled data without opening a connection.
 
 The wording of the controls and their Arabic translation are our summary, and the evidence and the forms are our suggestion. The Center's document is the reference. See [NOTICE.md](NOTICE.md).
 
+### Decision No. 36 of 2026
+
+On 19 August 2026 the Center issued [Decision No. 36 of 2026](https://www.ncsc.gov.bh/static_assets/documents/decision-36-2026.pdf), in force from that day. It adopts Cyber Security Standards for Critical Sectors, a national programme to measure cybersecurity maturity and a yearly cybersecurity risk assessment. The standards are not published. The Center sends them through secure channels to the entities they bind, so this tool does not cover them. The decision neither mentions the 2022 controls nor repeals them by name. If your entity is in a critical sector, ask the Center what applies to it.
+
 ## Change it
 
 The data is in `data/controls.json` and the page text in `data/ui.json`. After a change:
@@ -169,6 +173,10 @@ Bahrain's National Cyber Security Center and its place among the national center
 ### المصدر
 
 الضوابط وأرقامها وصفحاتها من وثيقة المركز المنشورة بالإنجليزية، أما الصياغة المختصرة والترجمة العربية والأدلة والنماذج فمن عملنا، والمرجع هو وثيقة المركز.
+
+### القرار رقم 36 لسنة 2026
+
+أصدر المركز في 19 أغسطس 2026 [القرار رقم 36 لسنة 2026](https://www.ncsc.gov.bh/static_assets/documents/decision-36-2026.pdf) وبدأ العمل به من يوم صدوره، وهو يعتمد معايير الأمن السيبراني للقطاعات الحيوية وبرنامجا وطنيا لقياس النضج السيبراني وتقييما سنويا للمخاطر السيبرانية، ولا ينشر المركز المعايير بل يرسلها إلى الجهات الملزمة بها عبر قنوات آمنة، لذلك لا تشملها هذه الأداة، ولا يذكر القرار ضوابط عام 2022 ولا يلغيها بالاسم، فإن كانت جهتك في قطاع حيوي فارجع إلى المركز لمعرفة ما يلزمها.
 
 المركز الوطني للأمن السيبراني في البحرين ودوره بين المراكز الوطنية في دول الخليج العربي في فصل الحوكمة من كتابي [الأمن السيبراني في الخليج العربي](https://cyberingulf.3li.info/).
 

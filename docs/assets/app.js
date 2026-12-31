@@ -12,7 +12,7 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(
 const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch { /* private window: the page works, it just forgets */ } } };
 
 const TABS = ['list', 'calendar', 'incident', 'forms', 'report', 'sources'];
-const LINKS = { src_doc: 'https://www.ncsc.gov.bh/assets/images/baseline_cybersecurity_controls_v1_80828fdb7d.pdf', src_site: 'https://www.ncsc.gov.bh/' };
+const LINKS = { src_doc: 'https://www.ncsc.gov.bh/assets/images/baseline_cybersecurity_controls_v1_80828fdb7d.pdf', src_d36: 'https://www.ncsc.gov.bh/static_assets/documents/decision-36-2026.pdf', src_site: 'https://www.ncsc.gov.bh/' };
 
 let a = core.emptyAssessment();
 try { a = core.clean(data, JSON.parse(store.get(KEY))); } catch { /* a damaged save starts empty */ }
@@ -174,7 +174,7 @@ const VIEWS = {
     widths($('#main'));
   },
   sources() {
-    $('#main').innerHTML = `<div class="src"><section><h2>${t('src_t')}</h2><p class="say">${t('src_p')}</p><ul>${Object.entries(LINKS).map(([k, u]) => `<li><a href="${u}">${t(k)}</a></li>`).join('')}</ul></section>${['fine', 'unit', 'note'].map((k) => `<section><h3>${t(`${k}_t`)}</h3><p class="say">${ids(t(`${k}_p`))}</p></section>`).join('')}</div>`;
+    $('#main').innerHTML = `<div class="src"><section><h2>${t('src_t')}</h2><p class="say">${t('src_p')}</p><ul>${Object.entries(LINKS).map(([k, u]) => `<li><a href="${u}">${t(k)}</a></li>`).join('')}</ul></section>${['d36', 'fine', 'unit', 'note'].map((k) => `<section><h3>${t(`${k}_t`)}</h3><p class="say">${ids(t(`${k}_p`))}</p></section>`).join('')}</div>`;
   },
 };
 

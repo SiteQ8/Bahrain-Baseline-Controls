@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.0.1
+
+- Note on Decision No. 36 of 2026, which adopts unpublished standards for critical sectors
+
 ## 1.0.0
 
 - The 81 controls of NCSC-CP-D22-0001 in Arabic and English

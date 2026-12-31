@@ -1,6 +1,6 @@
 {
   "name": "bahrain-baseline-controls",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Readiness toolkit for the Baseline Cybersecurity Controls of Bahrain, NCSC-CP-D22-0001, in Arabic and English",
   "type": "module",
   "bin": {

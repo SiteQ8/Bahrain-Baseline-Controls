@@ -551,6 +551,18 @@
   "ar": "موقع المركز الوطني للأمن السيبراني",
   "en": "The Center’s website"
  },
+ "src_d36": {
+  "ar": "القرار رقم 36 لسنة 2026، ملف PDF بالعربية",
+  "en": "Decision No. 36 of 2026, PDF in Arabic"
+ },
+ "d36_t": {
+  "ar": "القرار رقم 36 لسنة 2026",
+  "en": "Decision No. 36 of 2026"
+ },
+ "d36_p": {
+  "ar": "أصدر المركز في 19 أغسطس 2026 القرار رقم 36 لسنة 2026 وبدأ العمل به من يوم صدوره، وهو يعتمد معايير الأمن السيبراني للقطاعات الحيوية وبرنامجا وطنيا لقياس النضج السيبراني وتقييما سنويا للمخاطر السيبرانية، ولا ينشر المركز المعايير بل يرسلها إلى الجهات الملزمة بها عبر قنوات آمنة، لذلك لا تشملها هذه الأداة، ولا يذكر القرار ضوابط عام 2022 ولا يلغيها بالاسم، فإن كانت جهتك في قطاع حيوي فارجع إلى المركز لمعرفة ما يلزمها.",
+  "en": "On 19 August 2026 the Center issued Decision No. 36 of 2026, in force from that day. It adopts Cyber Security Standards for Critical Sectors, a national programme to measure cybersecurity maturity and a yearly cybersecurity risk assessment. The standards are not published. The Center sends them through secure channels to the entities they bind, so this tool does not cover them. The decision neither mentions the 2022 controls nor repeals them by name. If your entity is in a critical sector, ask the Center what applies to it."
+ },
  "unit_t": {
   "ar": "كيف عددنا الضوابط",
   "en": "How the controls are counted"
