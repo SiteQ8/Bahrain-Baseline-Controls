@@ -233,10 +233,10 @@ tbody th{font-weight:500}
   .side .first{display:none}
 }
 @media (max-width:640px){
-  .top{align-items:flex-start}
+  .top{flex-wrap:wrap;gap:12px 4px}.brand{flex:1;gap:10px}
   .brand svg{width:34px;height:34px}
-  .brand b{display:none}.brand span{font-size:14px;color:var(--ink);font-weight:500;max-width:17ch}
-  .tools>*{padding:4px 8px}.tools a,.tools [data-tour]{display:none}.tools .alarm{font-size:14px;margin:0}
+  .brand b{font-size:15px;line-height:1.6}.brand span{display:none}
+  .tools{display:contents}.tools>*{padding:4px 10px}.tools a,.tools [data-tour]{display:none}.tools .alarm{order:3;flex:1 1 100%;margin:0}
   .sieve{max-width:350px;margin-inline:auto}#hint{min-height:0;margin:0;padding:0;border:0}.zones{grid-template-columns:1fr 1fr}
   .open{gap:0}.start{display:contents}.map{order:1;margin-top:16px}#hint{order:2;margin-top:10px}#who{order:3}#answer{order:4}
   .cl{grid-template-columns:minmax(0,1fr);padding:14px}.cl>*,.cl>.num{grid-column:1}
